@@ -1,0 +1,7 @@
+{
+  "name": "ZamaZone - Smart Shopping",
+  "description": "A modern e-commerce platform with an AI-powered shopping assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
